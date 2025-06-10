@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produk - Makna Tumbuh Garden</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <img src="assets/images/logo.png" alt="Logo Makna Tumbuh Garden" class="logo" />
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="produk">
+    <h1>Produk Kami</h1>
+    <div class="produk-list">
+      <div class="produk-item">
+        <img src="assets/images/selada.jpg" alt="Selada Hidroponik" />
+        <h2>Selada Hidroponik</h2>
+        <p>Segar, sehat dan renyah</p>
+      </div>
+      <div class="produk-item">
+        <img src="assets/images/abmix.jpg" alt="AB Magic AB-Mix" />
+        <h2>AB Magic AB-Mix</h2>
+        <p>Hasil yang sangat optimal</p>
+      </div>
+      <div class="produk-item">
+        <img src="assets/images/lele.jpg" alt="Lele Peju" />
+        <h2>Lele Peju</h2>
+        <p>Sehat dan gurih</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Kontak: <a href="mailto:naufalasyraf2101@gmail.com">naufalasyraf2101@gmail.com</a> | WhatsApp: <a href="https://wa.me/6281292618160" target="_blank">081292618160</a></p>
+  </footer>
+</body>
+</html>

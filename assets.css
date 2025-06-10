@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7fdf7;
+  color: #333;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.logo {
+  height: 50px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  text-decoration: none;
+  color: #228B22;
+  font-weight: bold;
+}
+main {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+.produk-list {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.produk-item {
+  flex: 1 1 250px;
+  background-color: #e7ffe7;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.produk-item img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #d1ffd1;
+  margin-top: 40px;
+}
