@@ -1,0 +1,1 @@
+V4.1: Upload folder, set Vercel Root Directory VELTRIX_Affiliate_V4_1, redeploy. Existing Firebase and environment unchanged. Generate AI Voice, play WAV preview, upload photo, Generate video, play downloaded WebM/MP4. WebM Opus preferred. Keep tab open. No live browser or Gemini test performed.

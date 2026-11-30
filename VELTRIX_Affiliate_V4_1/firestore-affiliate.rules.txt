@@ -1,0 +1,4 @@
+// Tambahkan blok ini DI DALAM match /databases/{database}/documents pada rules lama. Jangan hapus rules lama.
+match /affiliateHQ/{uid} {
+  allow read, write: if request.auth != null && request.auth.uid == uid;
+}
